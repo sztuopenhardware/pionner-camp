@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "title": "鹏企创新先锋营校企合作布局",
+    "subtitle": "University – Enterprise Cooperation Layout of Pengqi Innovation Pioneer Camp",
+    "brandCn": "鹏 企 创 新 先 锋 营",
+    "brandEn": "PENGQI INNOVATION PIONEER CAMP",
+    "showCategoryBar": true
+  },
+  "categories": [
+    {
+      "id": "cat1",
+      "name": "方向一",
+      "color": "#F8A64B"
+    },
+    {
+      "id": "cat2",
+      "name": "方向二",
+      "color": "#F3DE2C"
+    },
+    {
+      "id": "cat3",
+      "name": "方向三",
+      "color": "#1CC5DC"
+    }
+  ],
+  "districtPins": {
+    "01": [1249.3, 477.9],
+    "02": [1090.3, 401.1],
+    "03": [728.8, 436.5],
+    "04": [944.6, 652.8],
+    "05": [729.8, 720.4],
+    "06": [512.9, 793.3],
+    "07": [551.7, 340.2],
+    "08": [426.8, 570.2],
+    "09": [1106.1, 634.5],
+    "10": [1443.4, 629.8]
+  },
+  "streets": [
+    {
+      "id": "street-gm",
+      "districtId": "07",
+      "name": "公明街道",
+      "anchor": [508, 285],
+      "box": [130, 225],
+      "enterprises": [
+        { "name": "深圳示例智能装备有限公司", "categoryId": "cat3", "logoDataUrl": "" },
+        { "name": "深圳示例光电子技术有限公司", "categoryId": "cat1", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-xa",
+      "districtId": "08",
+      "name": "新安街道",
+      "anchor": [405, 650],
+      "box": [85, 575],
+      "enterprises": [
+        { "name": "深圳示例开源硬件科技有限公司", "categoryId": "cat1", "logoDataUrl": "" },
+        { "name": "深圳示例工业设计有限公司", "categoryId": "cat2", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-yh",
+      "districtId": "06",
+      "name": "粤海街道",
+      "anchor": [495, 765],
+      "box": [120, 810],
+      "enterprises": [
+        { "name": "深圳示例机器人创新有限公司", "categoryId": "cat1", "logoDataUrl": "" },
+        { "name": "深圳示例半导体科技有限公司", "categoryId": "cat2", "logoDataUrl": "" },
+        { "name": "深圳示例物联感知有限公司", "categoryId": "cat3", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-gl",
+      "districtId": "03",
+      "name": "观澜街道",
+      "anchor": [745, 355],
+      "box": [735, 205],
+      "enterprises": [
+        { "name": "深圳示例精密制造有限公司", "categoryId": "cat2", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-fb",
+      "districtId": "05",
+      "name": "福保街道",
+      "anchor": [735, 768],
+      "box": [680, 915],
+      "enterprises": [
+        { "name": "深圳示例数字创意有限公司", "categoryId": "cat3", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-gy",
+      "districtId": "04",
+      "name": "桂园街道",
+      "anchor": [905, 692],
+      "box": [885, 865],
+      "enterprises": [
+        { "name": "深圳示例科学仪器有限公司", "categoryId": "cat1", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-lc",
+      "districtId": "02",
+      "name": "龙城街道",
+      "anchor": [1035, 425],
+      "box": [1015, 205],
+      "enterprises": [
+        { "name": "深圳示例新能源科技有限公司", "categoryId": "cat1", "logoDataUrl": "" },
+        { "name": "深圳示例未来智造有限公司", "categoryId": "cat3", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-kz",
+      "districtId": "01",
+      "name": "坑梓街道",
+      "anchor": [1295, 420],
+      "box": [1635, 265],
+      "enterprises": [
+        { "name": "深圳示例储能技术股份有限公司", "categoryId": "cat1", "logoDataUrl": "" },
+        { "name": "深圳示例新材料科技有限公司", "categoryId": "cat2", "logoDataUrl": "" },
+        { "name": "深圳示例自动化设备有限公司", "categoryId": "cat3", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-lt",
+      "districtId": "01",
+      "name": "龙田街道",
+      "anchor": [1255, 515],
+      "box": [1635, 435],
+      "enterprises": [
+        { "name": "深圳示例生物医疗器械有限公司", "categoryId": "cat2", "logoDataUrl": "" },
+        { "name": "深圳示例微电子科技有限公司", "categoryId": "cat3", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-stj",
+      "districtId": "09",
+      "name": "沙头角街道",
+      "anchor": [1065, 650],
+      "box": [1120, 825],
+      "enterprises": [
+        { "name": "深圳示例海洋智能科技有限公司", "categoryId": "cat3", "logoDataUrl": "" }
+      ]
+    },
+    {
+      "id": "street-kc",
+      "districtId": "10",
+      "name": "葵涌街道",
+      "anchor": [1468, 540],
+      "box": [1635, 585],
+      "enterprises": [
+        { "name": "深圳示例生命健康科技有限公司", "categoryId": "cat2", "logoDataUrl": "" }
+      ]
+    }
+  ]
+}
